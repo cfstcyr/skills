@@ -1,6 +1,6 @@
 ---
 name: ai-prose
-description: Write or revise text that a model reads, such as system prompts, AGENTS.md files, skills, tool descriptions and error messages. Use when a task asks to write, shorten or review such text.
+description: Write or revise text that a model reads, such as system prompts, sub-agent prompts, AGENTS.md files, skills, tool descriptions and error messages. Use when you write, shorten or review such text.
 ---
 
 # AI prose
