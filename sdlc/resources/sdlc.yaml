@@ -1,0 +1,13 @@
+# Read by the sdlc skill.
+definition_of_done: an open pull request with passing checks
+roles:
+  builder:
+    agents:                       # one agent per entry
+      - model: anthropic/claude-opus-5-5
+  reviewer:
+    agents:
+      - model: google-vertex/gemini-4-carbon
+        fallback: [anthropic/claude-fable-5-2]
+  qa:
+    agents:
+      - model: anthropic/claude-opus-5-5

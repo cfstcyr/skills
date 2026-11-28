@@ -1,0 +1,13 @@
+# Reply in this format. Do not write to this file.
+reviewed: <commit> against base <commit>
+verdict: pass | fail      # fail when real use would hit at least one finding that the change caused
+findings:                 # [] when there is none
+  - id: R1
+    where: <file>:<line>
+    what: <what is wrong, in one sentence>
+    reach: <how real use gets there: the command or the steps>
+    impact: <what goes wrong for the user, and how often>
+    origin: change | before   # "before" when the problem was already there at the base
+    fix: <the smallest correction, in words>
+    effort: small | medium | large   # the size of that fix
+    worth: fix | optional | skip     # your advice: impact against effort
