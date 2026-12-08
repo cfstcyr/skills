@@ -1,7 +1,11 @@
 <!-- Reply in this format. Do not write to this file. -->
 # Scout report: <the request in one line>
 
-**Proof:** at `<commit>`, <the exact command or steps, and the output, that show what the request describes>
+## Proof
+
+At `<commit>`:
+
+- P1: <the exact command or steps, and the output, that show what the request describes>
 
 **Cause:** <the file and line, and why it gives that result. For a new feature: what exists today and where the feature belongs.>
 
