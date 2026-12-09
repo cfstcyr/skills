@@ -5,7 +5,7 @@
 
 **Tested:** `<commit>` against base `<commit>`, on <the inputs and the environment>.
 
-**Log:** <the path of a file, kept after your cleanup, with every command and its full output>
+**Log:** <the path of a file in the request's folder, with every command and its full output>
 
 | # | Case | Blocking | Before | After | Result |
 |---|------|----------|--------|-------|--------|

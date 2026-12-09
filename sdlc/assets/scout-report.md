@@ -17,7 +17,11 @@ At `<commit>`:
 
 ## Security
 
-<Each security problem that you found: the file and line, and how it can be used. Write "None" when there is none.>
+<Each security problem that you found, for the builder to fix: the file and line, and how it can be used. Write "None" when there is none.>
+
+## Other problems
+
+<Each problem that you found and that the request does not need, for the owner: the file and line, and what it does. Write "None" when there is none.>
 
 ## Open
 

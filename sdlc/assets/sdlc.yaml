@@ -1,13 +1,23 @@
 # Read by the sdlc skill.
-definition_of_done: an open pull request with passing checks
+definition_of_done: <where a change stops>
 roles:
   builder:
     agents:                       # one agent per entry
-      - model: anthropic/claude-opus-5-5
+      - model: <provider/model>
   reviewer:
     agents:
-      - model: google-vertex/gemini-4-carbon
-        fallback: [anthropic/claude-fable-5-2]
+      - model: <provider/model>
+        fallback: [<provider/model>]
   qa:
     agents:
-      - model: anthropic/claude-opus-5-5
+      - model: <provider/model>
+board:
+  where: <where the board is>
+  no_card: <what the lead does when a request has no card>
+  columns:                        # only the columns that a card moves to
+    - name: <the name of the column on the board>
+      id: <what the tool needs to move a card there, when the name is not enough>
+      when: <the moment when the card moves there>
+records:
+  - what: <a document or files to keep>
+    where: <the place, and how they get there>
