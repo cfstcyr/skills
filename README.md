@@ -16,12 +16,13 @@ Write and revise text that a model reads: system prompts, `AGENTS.md` files, ski
 
 ### `sdlc`
 
-Take a code change from the request to delivery without supervision.
+Take a code change from the request to delivery.
 
 - Five roles deliver a change, each a separate agent that owns one result: the lead receives the request and decides, a scout proves the problem and finds its cause, a builder makes the change, a reviewer reads the plan or the code, and QA runs the product before and after the change.
 - The process follows the parts of the work, where a part is something that QA can run by itself. The lead makes a change that does not change what the product does, like a typo, alone. One part goes to a builder, then to a reviewer and QA. With two parts or more, the lead plans, has the plan reviewed, starts one builder per part in parallel and merges.
 - The scout, the reviewer and QA reply in a fixed format (`assets/`), and the QA report goes to the owner unchanged.
 - The lead sends back to the builder only what the reports mark as blocking, and lists the other problems for the owner to decide on. It decides by itself, and asks only for decisions that belong to the owner.
+- Ask to work on the request together, and the lead stops for your decision after the scout's report, after the review of the plan, after the review and QA reports, and before a step that cannot be undone.
 - An optional `sdlc.yaml` at the project root sets the definition of done, the agents of each role, the board where the card of a request moves, and the records to keep. The board can be a tracker such as Jira, a board file or one file for each card. Ask the agent to set it up: it infers what it can and asks only for the rest.
 
 ## Install

@@ -1,11 +1,11 @@
 ---
 name: sdlc
-description: Take a code change from the request to delivery without supervision. Use when a task hands over a whole change to build, fix or ship, not one step of it.
+description: Take a code change from the request to delivery. Use when a task hands over a whole change to build, fix or ship, not one step of it.
 ---
 
 # SDLC
 
-The owner is not watching. Take the request as far as the project's instructions let you go alone.
+The owner is not watching. Take the request as far as the project's instructions let you go alone. When the owner asks to work on it with you, follow `references/hands-on.md`.
 
 Read `sdlc.yaml` at the project root when it exists. It gives the lead the definition of done, the agents of each role, the board where the request's card moves, and the records to keep. When the owner asks to set it up, follow `references/setup.md`.
 
