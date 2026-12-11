@@ -1,6 +1,6 @@
 ---
 name: sdlc
-description: Take a code change from the request to delivery. Use when a task hands over a whole change to build, fix or ship, not one step of it.
+description: Take a code change from the request to delivery.
 ---
 
 # SDLC
