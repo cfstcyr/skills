@@ -1,4 +1,4 @@
-<!-- Reply in this format. Do not write to this file. -->
+<!-- Report in this format. Do not write to this file. -->
 # QA report: <the request in one line>
 
 **Verdict:** PASS | FAIL | PASS WITH LIMITS. <One sentence that the owner can act on. FAIL when a blocking case fails. PASS WITH LIMITS when only other cases fail, or when something was not tested.>

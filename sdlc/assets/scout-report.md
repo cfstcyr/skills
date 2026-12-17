@@ -1,4 +1,4 @@
-<!-- Reply in this format. Do not write to this file. -->
+<!-- Report in this format. Do not write to this file. -->
 # Scout report: <the request in one line>
 
 ## Proof
