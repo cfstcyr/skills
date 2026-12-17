@@ -1,6 +1,6 @@
 # Setup
 
-`sdlc.yaml` holds what the repository cannot show: the definition of done, the agents of each role, and, when the owner wants them, the board and the records. Commands, checks and project rules stay in the project's instructions. Every lead reads both files, so a fact written in both goes out of date in one of them.
+`sdlc.yaml` holds what the repository cannot show: the definition of done, the agents to start for a role, and, when the owner wants them, the board and the records. Commands, checks and project rules stay in the project's instructions. Every lead reads both files, so a fact written in both goes out of date in one of them.
 
 Each value is a sentence that a lead acts on. Write it so that the lead needs no second question. Name the action, and leave the command for it to the project's instructions.
 

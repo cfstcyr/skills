@@ -9,7 +9,7 @@
 
 | # | Case | Blocking | Before | After | Result |
 |---|------|----------|--------|-------|--------|
-| 1 | <what a user does, with the exact command> | yes / no <yes when the request asks for it, users do it in normal use, or a failure does harm> | <what happened without the change. Add the id of the scout's proof that the case repeats, like (P1).> | <what happens now> | pass / fail |
+| 1 | <what a user does, with the exact command> | yes / no <yes when the request asks for it, users do it in normal use, or a failure does harm> | <what happened without the change. For a result on a screen, add the path of a screenshot. Add the id of the scout's proof that the case repeats, like (P1).> | <what happens now, in the same form> | pass / fail |
 
 ## Failures
 

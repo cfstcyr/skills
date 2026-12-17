@@ -2,7 +2,7 @@
 definition_of_done: <where a change stops>
 roles:
   builder:
-    agents:                       # one agent per entry
+    agents:                       # the agents to start for this role, one per entry
       - model: <provider/model>
   reviewer:
     agents:
